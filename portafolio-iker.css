@@ -1,0 +1,209 @@
+/*VARIABLES DE COLORES*/
+:root {
+    --color-principal: #1f2937;
+    --color-secundario: #4a90e2;
+    --color-fondo: #ffffff;
+    --color-borde: #696969;
+}
+
+/*RESET BÁSICO*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*el padding no aumente el tamaño total de la caja */
+}
+
+/*ESTILO GENERAL DEL BODY*/
+body {
+    font-family: Arial, Helvetica, sans-serif; /*tipo de letra*/
+    line-height: 1.6; /*espacio entre líneas para que no esté todo pegado*/
+    background-color: var(--color-fondo);
+    color: #333;
+}
+
+/*CABECERA PRINCIPAL*/
+.header-principal {
+    background-color: var(--color-principal);
+    color: var(--color-fondo);
+    padding: 20px;
+}
+
+/*BARRA SUPERIOR CON ENLACES A REDES*/
+.parte-superior {
+    display: flex;
+    justify-content: flex-end; /*enlaces de las redes hacia la derecha*/
+    margin-bottom: 20px;
+}
+
+/*ESTILO DE LOS BOTONES DE LINKEDIN Y GITHUB*/
+.redes {
+    display: inline-block; /*se coloca en la misma línea y permite cambiar su tamaño */
+    background-color: var(--color-secundario);
+    color: var(--color-fondo);
+    text-decoration: none;
+    font-weight: bold; 
+    padding: 5px 10px;
+    margin-left: 10px; /*separación entre un botón y otro*/
+}
+
+/*EFECTO AL PASAR EL RATÓN POR LOS BOTONES*/
+.redes:hover{
+  transform: scale(1.10); /*hace que el botón crezca un poco*/
+}
+
+
+/* CONTENIDO DEL HEADER */
+.contenido {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;  /*la foto y el texto se colocan debajo si no caben*/
+    align-items: center;
+    justify-content: center;
+}
+
+.contenido img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /*foto redonda*/
+}
+.contenido img:hover {
+    transform: scale(1.05); /*crece un poco*/
+}
+
+/*ESTILO DEL NOMBRE PRINCIPAL*/
+.info h1 {
+    font-size: 28px; 
+    margin-bottom: 5px; 
+}
+
+/*ESTILO DE LOS ENLACES DE EMAIL Y TELÉFONO*/
+.info a {
+    color: var(--color-secundario); 
+    text-decoration: none;
+}
+
+.contenedor {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/*SECCIONES GENERALES*/
+main section {
+    margin-bottom: 30px;
+    background-color: var(--color-fondo);
+    padding: 20px;
+}
+
+/*TÍTULOS DE CADA SECCIÓN*/
+section h2 {
+    margin-bottom: 15px;
+    color: var(--color-principal);
+}
+
+/*LISTAS*/
+ul {
+    margin-left: 20px; /*hueco a la izquierda para que los puntos se vean bien*/
+}
+
+li {
+    margin-bottom: 8px; /*separación entre cada frase de la lista*/
+}
+
+
+/*TABLAS*/
+table {
+    width: 100%;
+    border-collapse: collapse; /*evita bordes dobles */
+    margin: 20px 0;            /*espacio arriba y abajo de la tabla */
+    background-color: var(--color-fondo);
+}
+
+/*CELDAS Y ENCABEZADOS DE LA TABLA*/
+table th, table td {
+    border: 1px solid var(--color-borde); 
+    padding: 12px;             
+    text-align: center;          
+}
+
+/* ENCABEZADO DE LA TABLA*/
+table th {
+    background-color:var(--color-fondo);
+    font-weight: bold;
+}
+
+/*BARRAS DE PROGRESO*/
+progress {
+    width: 100%;
+    height: 15px;
+}
+
+/*CONTENEDOR DE LAS HABILIDADES */
+.cards-habilidades {
+    display: flex;
+    flex-wrap: wrap; /*permite que las tarjetas bajen a otra fila si no caben */
+    gap: 15px;
+}
+
+/*TARJETAS DE HABILIDADES*/
+.card-habilidad {
+    flex: 1 1 250px; /*permite que las tarjetas se adapten al tamaño de pantalla */
+    padding: 15px;
+    border: 1px solid var(--color-borde);
+    text-align: center;
+    border-bottom: 3px solid var(--color-borde);
+}
+
+/*CONTENEDOR DE LAS TARJETAS DE PRÁCTICAS */
+.cards-practicas {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap; /*las tarjetas se reorganizan en pantallas pequeñas */
+    justify-content: center;
+}
+
+/*TARJETAS DE PRÁCTICAS*/
+.card {
+    flex: 1 1 250px; /*hace que las tarjetas se ajusten al espacio disponible*/
+    padding: 15px;
+    text-align: center;
+    background-color: var(--color-fondo);
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+}
+
+.card:hover {
+    transform: scale(1.10);  
+}
+
+/*FORMULARIO*/
+
+/*CAMPOS DEL FORMULARIO*/
+form input,form textarea {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+    border: 1px solid var(--color-borde);
+}
+
+/*BOTÓN DEL FORMULARIO*/
+button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background-color: var(--color-secundario);
+    color: var(--color-fondo);
+    font-weight: bold;
+}
+
+/* PIE DE PÁGINA*/
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: var(--color-principal);
+    color: var(--color-fondo);
+}
+
